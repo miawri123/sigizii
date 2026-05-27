@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisis Cluster Makanan - SiGizi</title>
+    <!-- Kita gunakan style.css yang sama -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        /* Style khusus untuk halaman analisis */
+        .cluster-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .cluster-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .cluster-card h3 {
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+        .cluster-card ul {
+            padding-left: 20px;
+        }
+        .centroid-list {
+            font-size: 0.9em;
+            background-color: #f9f9f9;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .centroid-list strong {
+            color: #34495e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Analisis Cluster K-Means</h1>
+            <p>Klik tombol di bawah untuk menjalankan model ML K-Means dan mengelompokkan semua makanan di database berdasarkan profil nutrisinya.</p>
+            <p><a href="/">&larr; Kembali ke Rekomendasi Utama</a></p>
+        </header>
+        <main>
+            <button type="button" id="run-analysis-btn">Jalankan Analisis Cluster 🤖</button>
+            
+            <div id="loading" class="hidden" style="margin-top: 20px;">
+                <div class="spinner"></div>
+                <p>AI sedang menganalisis data dan melatih model... (Ini mungkin perlu beberapa detik)</p>
+            </div>
+            
+            <div id="analysis-results" style="margin-top: 30px;">
+                <!-- Hasil cluster akan ditampilkan di sini -->
+            </div>
+        </main>
+    </div>
+    
+    <!-- Link ke file JS baru -->
+    <script src="{{ url_for('static', filename='js/analysis.js') }}"></script>
+</body>
+</html>
+

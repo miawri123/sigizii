@@ -1,0 +1,164 @@
+Nama Makanan,Kategori,Kalori (kcal/100g),Protein (g/100g),Karbohidrat (g/100g),Lemak (g/100g),Serat (g/100g)
+Beras putih,Karbohidrat,130,2.4,28,0.3,0.4
+Beras merah,Karbohidrat,111,2.6,23,0.9,1.8
+Kentang,Karbohidrat,77,2,17,0.1,2.2
+Ubi jalar,Karbohidrat,86,1.6,20,0.1,3
+Jagung manis,Karbohidrat,96,3.4,21,1.5,2.7
+Singkong,Karbohidrat,160,1.4,38,0.3,1.8
+Quinoa,Karbohidrat,120,4.1,21,1.9,2.8
+Oatmeal,Karbohidrat,68,2.4,12,1.4,1.7
+Roti gandum,Karbohidrat,247,13,41,4.2,7
+Pasta gandum,Karbohidrat,131,5,25,1.1,1.3
+Daging ayam dada,Protein Hewani,165,31,0,3.6,0
+Daging sapi tanpa lemak,Protein Hewani,250,26,0,15,0
+Daging kambing,Protein Hewani,143,27,0,3,0
+Ikan salmon,Protein Hewani,208,20,0,13,0
+Ikan tuna,Protein Hewani,144,23,0,4.9,0
+Telur ayam,Protein Hewani,155,13,1.1,11,0
+Udang,Protein Hewani,99,24,0.2,0.3,0
+Cumi-cumi,Protein Hewani,92,15,3.1,1,0
+Tahu,Protein Nabati,76,8,1.9,4.8,0.3
+Tempe,Protein Nabati,193,19,9.4,10.8,1.4
+Bayam,Sayuran,23,2.9,3.6,0.4,2.2
+Brokoli,Sayuran,34,2.8,6.6,0.4,2.6
+Kangkung,Sayuran,19,2.6,3.1,0.2,2
+Kacang panjang,Sayuran,47,2.8,8.4,0.4,3.2
+Wortel,Sayuran,41,0.9,10,0.2,2.8
+Kubis,Sayuran,25,1.3,6,0.1,2.5
+Kembang kol,Sayuran,25,2,5,0.3,2
+Selada,Sayuran,15,1.4,2.9,0.2,1.3
+Tomat,Sayuran,18,0.9,3.9,0.2,1.2
+Terong,Sayuran,25,1,6,0.2,3
+Apel,Buah,52,0.3,14,0.2,2.4
+Pisang,Buah,89,1.1,23,0.3,2.6
+Jeruk,Buah,47,0.9,12,0.1,2.4
+Pepaya,Buah,43,0.5,11,0.3,1.7
+Mangga,Buah,60,0.8,15,0.4,1.6
+Semangka,Buah,30,0.6,8,0.2,0.4
+Melon,Buah,34,0.8,8.2,0.2,0.9
+Nanas,Buah,50,0.5,13,0.1,1.4
+Pir,Buah,57,0.4,15,0.1,3.1
+Strawberry,Buah,32,0.7,7.7,0.3,2
+Blueberry,Buah,57,0.7,14,0.3,2.4
+Alpukat,Buah,160,2,9,15,7
+Kacang tanah,Kacang,567,25,16,49,8.5
+Kacang almond,Kacang,579,21,22,50,12.5
+Kacang mete,Kacang,553,18,30,44,3.3
+Kacang kedelai rebus,Kacang,141,12,11,6,4.2
+Chia seed,Biji,486,16,42,31,34
+Biji bunga matahari,Biji,584,21,20,51,8.6
+Biji labu,Biji,559,30,11,49,6
+Kacang hijau,Kacang,105,7,19,0.4,7.6
+Kacang merah rebus,Kacang,127,9,23,0.5,6.4
+Kacang hitam,Kacang,132,9,23,0.5,8.7
+Kacang polong,Sayuran,81,5,14,0.4,5
+Jagung pipil,Sayuran,365,9,74,4.7,7.3
+Kedelai kering,Kacang,446,36,30,20,9
+Edamame,Kacang,122,11,10,5,5
+Buncis,Sayuran,31,1.8,7,0.1,3.4
+Labu kuning,Sayuran,26,1,7,0.1,0.5
+Singkong rebus,Karbohidrat,160,1.4,38,0.3,1.8
+Talas,Karbohidrat,142,1.5,34,0.1,5
+Sukun,Karbohidrat,103,1.1,27,0.2,4.9
+Sorgum,Karbohidrat,329,11,72,3.3,6.3
+Barley,Karbohidrat,354,12,73,2.3,17
+Gandum utuh,Karbohidrat,340,13,72,2.5,10.7
+Kismis,Buah,299,3.1,79,0.5,3.7
+Kurma,Buah,277,2,75,0.2,7
+Aprikot kering,Buah,241,3.4,63,0.5,7.3
+Plum kering,Buah,240,2.2,64,0.4,7.1
+Ceri segar,Buah,50,1,12,0.3,1.6
+Delima,Buah,83,1.7,19,1.2,4
+Kiwi,Buah,61,1.1,15,0.5,3
+Durian,Buah,147,1.5,27,5,3.8
+Salak,Buah,82,0.4,22,0.4,2.6
+Rambutan,Buah,68,0.9,16,0.2,0.9
+Duku,Buah,70,1,18,0.2,1
+Jambu biji,Buah,68,2.6,14,1,5.4
+Belimbing,Buah,31,1,7,0.3,2.8
+Sirsak,Buah,66,1,16,0.3,3.3
+Nangka,Buah,95,1.7,23,0.6,1.5
+Petai,Sayuran,142,11,25,1.2,5
+Jengkol,Sayuran,140,4.7,25,1.3,2
+Daun singkong,Sayuran,37,3.7,7,0.6,1.9
+Daun kelor,Sayuran,64,9.4,9,1.4,2
+Jamur tiram,Sayuran,33,3.3,6,0.4,2.3
+Jamur kancing,Sayuran,22,3.1,3.3,0.3,1
+Jamur kuping,Sayuran,25,1.5,6,0.2,5
+Ubi Jalar (kuning),Karbohidrat,86,1.6,20,0.1,3
+Mi Telur (kering),Karbohidrat,384,14,75,3,3
+Paha Ayam (tanpa kulit),Protein Hewani,120,20,0,3.5,0
+Ati Ayam,Protein Hewani,167,27,0,5.8,0
+Ikan Lele,Protein Hewani,105,18,0,2.9,0
+Ikan Kembung,Protein Hewani,125,20,0,4.5,0
+Ikan Tongkol,Protein Hewani,111,23,0,1.5,0
+Ikan Gurame,Protein Hewani,97,19,0,2.2,0
+Udang Segar,Protein Hewani,85,20,0,0.5,0
+Cumi-cumi,Protein Hewani,92,16,3,1.4,0
+Telur Puyuh,Protein Hewani,158,13,1,11,0
+Oncom,Protein Nabati,187,13,23,6,3
+Kacang Merah (kering),Kacang,333,25,60,1.5,25
+Kangkung,Sayuran,19,2.5,2.9,0.3,2
+Bayam Merah/Hijau,Sayuran,23,2.9,3.6,0.4,2.2
+Labu Siam,Sayuran,19,0.8,4.5,0.1,1.7
+Terong Ungu,Sayuran,25,1,6,0.2,3
+Nangka Muda,Sayuran,51,2,11,0.5,2.6
+Tauge,Sayuran,30,3,6,0.2,1.8
+Pare,Sayuran,17,1,4,0.1,2.8
+Sawi Hijau (caisim),Sayuran,22,2.3,3,0.3,1.2
+Buncis,Sayuran,31,1.8,7,0.1,3.4
+Mentimun,Sayuran,15,0.7,3.6,0.1,0.5
+Pepaya,Buah,43,0.5,11,0.3,1.7
+Nangka Matang,Buah,95,1.7,25,0.6,1.5
+Bihun Kering,Karbohidrat,364,0.7,83,0.1,1.8
+Roti Tawar Putih,Karbohidrat,265,9,49,3.2,2.7
+Ketupat,Karbohidrat,150,3.2,33,0.6,1.6
+Lontong,Karbohidrat,144,3,32,0.5,1.5
+Bubur Beras,Karbohidrat,65,1.2,14,0.2,0.3
+Sayap Ayam (tanpa kulit),Protein Hewani,203,30,0,8,0
+Ampela Ayam,Protein Hewani,154,30,0,3,0
+Usus Ayam,Protein Hewani,155,12,0,15,0
+Jantung Ayam,Protein Hewani,165,26,0,6,0
+Telur Bebek,Protein Hewani,185,13,1.4,14,0
+Iga Sapi,Protein Hewani,280,24,0,20,0
+Buntut Sapi,Protein Hewani,350,22,0,28,0
+Babat Sapi,Protein Hewani,85,17,0,1.7,0
+Otak Sapi,Protein Hewani,150,12,1.5,10,0
+Jantung Sapi,Protein Hewani,112,17,0.1,4.5,0
+Lidah Sapi,Protein Hewani,225,18,0,16,0
+Kikil Sapi,Protein Hewani,150,30,0,3,0
+Ikan Mas,Protein Hewani,127,16,0,6.7,0
+Ikan Patin,Protein Hewani,132,17,0,6.8,0
+Ikan Nila,Protein Hewani,96,20,0,1.7,0
+Ikan Bawal,Protein Hewani,143,19,0,7,0
+Ikan Tenggiri,Protein Hewani,109,21,0,2.2,0
+Ikan Cakalang,Protein Hewani,116,25,0,1,0
+Pindang Tongkol,Protein Hewani,120,24,0,2,0
+Ikan Asin Jambal Roti,Protein Hewani,190,40,0,2.5,0
+Ikan Peda,Protein Hewani,145,20,0,7,0
+Teri Medan (kering),Protein Hewani,290,42,3,12,1.5
+Bakso Sapi,Protein Hewani,175,10,15,8,1
+Sosis Sapi,Protein Hewani,300,13,3,26,0
+Kerang Dara,Protein Hewani,100,15,5,1.5,0
+Kepiting,Protein Hewani,87,18,0,1,0
+Belut,Protein Hewani,303,14,0,27,0
+Tahu Kuning,Protein Nabati,80,10,2,5,0.1
+Tahu Sutra,Protein Nabati,61,7,1.5,3.5,0.1
+Genjer,Sayuran,18,1.7,3.9,0.2,1.5
+Rebung,Sayuran,27,2.6,5.2,0.3,2.2
+Jantung Pisang,Sayuran,30,1.2,7,0.3,2
+Daun Pepaya,Sayuran,79,8,12,2,2
+Daun Kemangi,Sayuran,23,3.2,2.7,0.6,1.6
+Caisim,Sayuran,22,2.3,3,0.3,1.2
+Pakcoy,Sayuran,13,1.5,2.2,0.2,1
+Lobak,Sayuran,16,0.7,3.4,0.1,1.6
+Oyong,Sayuran,18,1,4,0.2,2
+Jambu Air,Buah,25,0.6,5.7,0.3,1.1
+Markisa,Buah,97,2.2,23,0.7,10
+Manggis,Buah,73,0.4,18,0.6,1.8
+Kelengkeng,Buah,60,1.3,15,0.1,1.1
+Sawo,Buah,83,0.4,20,1.1,5.3
+Srikaya,Buah,101,1.7,25,0.6,2.4
+Anggur,Buah,69,0.7,18,0.2,0.9
+Kemiri,Kacang,600,10,30,60,7
+Biji Melinjo,Biji,360,10,65,9,4

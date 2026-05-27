@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SiGizi - Perencana Gizi Cerdas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SiGizi</h1>
+            <p>Masukkan data Anda untuk mendapatkan rencana menu dengan takaran porsi otomatis.</p>
+        </header>
+        <main>
+            <form id="user-form">
+                <div class="form-group">
+                    <label for="umur">Umur (tahun)</label>
+                    <input type="number" id="umur" name="umur" required placeholder="Contoh: 25">
+                </div>
+                <div class="form-group">
+                    <label for="jenis_kelamin">Jenis Kelamin</label>
+                    <select id="jenis_kelamin" name="jenis_kelamin">
+                        <option value="pria">Pria</option>
+                        <option value="wanita">Wanita</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="tinggi">Tinggi Badan (cm)</label>
+                    <input type="number" id="tinggi" name="tinggi" required placeholder="Contoh: 170">
+                </div>
+                <div class="form-group">
+                    <label for="berat">Berat Badan (kg)</label>
+                    <input type="number" id="berat" name="berat" required placeholder="Contoh: 65">
+                </div>
+                <div class="form-group">
+                    <label for="aktivitas">Level Aktivitas</label>
+                    <select id="aktivitas" name="aktivitas">
+                        <option value="rendah">Rendah (Pekerja kantoran)</option>
+                        <option value="sedang">Sedang (Olahraga 3-5x seminggu)</option>
+                        <option value="tinggi">Tinggi (Olahraga 6-7x seminggu)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="tujuan">Tujuan Anda</label>
+                    <select id="tujuan" name="tujuan">
+                        <option value="diet">Diet (Menurunkan berat badan)</option>
+                        <option value="membangun otot">Membangun Otot</option>
+                        <option value="seimbang">Menjaga Berat Badan</option>
+                    </select>
+                </div>
+                <button type="submit" id="submit-btn">Dapatkan Rencana Menu</button>
+            </form>
+
+            <div id="result-container" class="hidden">
+                <div id="loading" class="hidden">
+                    <div class="spinner"></div>
+                    <p>AI sedang meracik menu terbaik untukmu...</p>
+                </div>
+                <div id="result-content">
+                    </div>
+                
+                <button type="button" id="reroll-btn" class="hidden">
+                    Coba Rekomendasi Menu Lainnya 🔄
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <div id="suggestion-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h2>Pratinjau Menu Baru</h2>
+            <div id="suggestion-preview">
+                </div>
+            <p>Apakah Anda ingin mengganti menu utama dengan menu baru ini?</p>
+            <div class="modal-actions">
+                <button id="confirm-change-btn">Ya, Ganti Menu</button>
+                <button id="cancel-change-btn">Tidak, Terima Kasih</button>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
